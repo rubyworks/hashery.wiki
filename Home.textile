@@ -1,1 +1,3 @@
-Welcome to the hashery wiki!
+The Hashery contains a small collection of Hash-related classes.
+
+Feel free to post an tips or tricks for using these classes here.
