@@ -7,8 +7,8 @@ The Dictionary class is a variation on Jan Molic's OrderedHash class. As with an
 
 Notice the keys are in the same order as given in the initializer.
 
-  d.order_by{ |k, v| k.to_s }
-  d.keys     #=> ['a','c','z']
+    d.order_by{ |k, v| k.to_s }
+    d.keys     #=> ['a','c','z']
 
 By setting the sort order via `#order_by`, all subsequent iterations or listings will be pre-sorted accordingly.
 
