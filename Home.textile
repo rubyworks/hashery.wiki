@@ -1,3 +1,10 @@
-The Hashery contains a small collection of Hash-related classes.
+The Hashery is a collection of Hash-like classes.
 
-Feel free to post an tips or tricks for using these classes here.
+This wiki is for end-users to write their own document about using the Hashery classes.
+
+Feel free to post an tips or tricks for using these classes.
+
+# Classes
+
+* [[Dictionary]]
+* [[Stash]]
