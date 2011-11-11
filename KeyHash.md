@@ -1,4 +1,4 @@
-KeyHash is just like Hash, except that all keys are converted to a uniform type, by default they are Strings. (Note: `KeyHash` used to be called `Stash`.)
+KeyHash is just like Hash, except that all keys are converted to a uniform type, by default they are Strings.
 
     require 'hashery/key_hash'
 
@@ -23,5 +23,7 @@ If you want the keys to be of some other type, you can alter them via the `#conv
     h  #=> {:a=>1, :b=>2}
 
 ## Note On Separate Gem
+
+`KeyHash` used to be called `Stash`. It was renamed to be more explicit and thus fit better with the rest of Hashery.
 
 Stash used to be a standalone library. In fact, you can still install `stash` as a separate gem. However you will get a aging discontinued version of the class. All new development is only available via `hashery`.
