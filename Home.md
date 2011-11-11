@@ -8,6 +8,5 @@ This wiki is for end-users to write their own documentation about using these cl
 * [[Stash]]
 
 ## Other Resources
-* [QED Documentation](http://rubyworks.github.com/hashery/docs/qed/index.html)
-* [RDoc API Documentation](http://rubyworks.github.com/hashery/docs/api/index.html)
-
+* [QED Documentation](http://rubydoc.info/gems/hashery/file/QED.rdoc)
+* [RDoc API Documentation](http://rubydoc.info/gems/hashery/frames)
