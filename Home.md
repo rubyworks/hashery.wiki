@@ -6,7 +6,8 @@ This wiki is for end-users to write their own documentation about using these cl
 
 * [[Dictionary]]
 * [[Stash]]
+* [[KeyHash]]
 
 ## Other Resources
 * [QED Documentation](http://rubydoc.info/gems/hashery/file/QED.rdoc)
-* [RDoc API Documentation](http://rubydoc.info/gems/hashery/frames)
+* [API Documentation](http://rubydoc.info/gems/hashery/frames)
